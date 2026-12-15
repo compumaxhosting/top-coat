@@ -10,6 +10,17 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "is-epoxy-flooring-worth-it-new-jersey",
+    title:
+      "Is Epoxy Flooring Worth It in New Jersey? Benefits, Costs, and Best Applications",
+    excerpt:
+      "Discover epoxy flooring in NJ, including benefits, installation costs, durability, maintenance, and the best residential and commercial applications.",
+    image: "/Images/epoxy-flooring2.webp",
+    category: "Epoxy Flooring",
+    date: "15 December 2026",
+    readTime: "10 min read",
+  },
+  {
     slug: "terrazzo-floor-restoration-vs-replacement",
     title:
       "Terrazzo Floor Restoration vs. Replacement: Which Is the Better Option?",
