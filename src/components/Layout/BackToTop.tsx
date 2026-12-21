@@ -62,8 +62,7 @@ const BackToTop = () => {
         visible
           ? "opacity-100 translate-y-0"
           : "opacity-0 translate-y-4 pointer-events-none"
-      }`}
-      style={{ width: SIZE, height: SIZE }}
+      } h-[52px] w-[52px]`}
     >
       {/* Background */}
       <div className="absolute inset-1 rounded-full bg-[#0d0f12] shadow-lg shadow-black/50 transition-colors duration-300 group-hover:bg-primary" />

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Label, SectionHeading } from "../SectionPrimitives";
 
 export default function InvestmentSection() {

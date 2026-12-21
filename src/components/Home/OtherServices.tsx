@@ -49,7 +49,7 @@ const OtherServices = ({ currentSlug }: OtherServicesProps) => {
 					ref={gridRef}
 					className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
 				>
-					{otherServices.map((service, index) => (
+					{otherServices.map((service) => (
 						<Link
 							key={service.slug}
 							href={`/services/${service.slug}`}
@@ -58,9 +58,6 @@ const OtherServices = ({ currentSlug }: OtherServicesProps) => {
 									? "translate-y-0 opacity-100"
 									: "translate-y-10 opacity-0"
 							}`}
-							style={{
-								transitionDelay: gridVisible ? `${index * 80}ms` : "0ms",
-							}}
 						>
 							{/* Image */}
 							<div className="relative h-52 w-full overflow-hidden">

@@ -1,4 +1,3 @@
-import { benefits } from "../data";
 import { Label, SectionHeading } from "../SectionPrimitives";
 
 export default function BenefitsSection() {

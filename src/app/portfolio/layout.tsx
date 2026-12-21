@@ -64,5 +64,29 @@ export default function PortfolioLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://www.topcoat-llc.com/portfolio#collection",
+    url: "https://www.topcoat-llc.com/portfolio",
+    name: "TopCoat Artistry LLC Project Portfolio",
+    description:
+      "Epoxy flooring, terrazzo, stamped concrete, and decorative concrete project gallery.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": "https://www.topcoat-llc.com/#website",
+      url: "https://www.topcoat-llc.com/",
+      name: "TopCoat Artistry LLC",
+    },
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      {children}
+    </>
+  );
 }

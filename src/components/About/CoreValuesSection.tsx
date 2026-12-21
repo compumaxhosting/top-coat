@@ -55,15 +55,12 @@ const CoreValuesSection = () => {
 					ref={gridRef}
 					className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4"
 				>
-					{values.map(({ icon: Icon, title, desc }, index) => (
+					{values.map(({ icon: Icon, title, desc }) => (
 						<div
 							key={title}
 							className={`rounded-xl p-6 text-center transition-all duration-700 bg-[#14161A] ${
 								gridVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
 							}`}
-							style={{
-								transitionDelay: gridVisible ? `${index * 100}ms` : "0ms",
-							}}
 						>
 							<div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10">
 								<Icon className="h-7 w-7 text-primary" />

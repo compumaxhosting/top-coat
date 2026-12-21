@@ -1,4 +1,3 @@
-import { steps } from "../data";
 import { Label, SectionHeading } from "../SectionPrimitives";
 
 export default function ProcessSection() {

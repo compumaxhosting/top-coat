@@ -5,9 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ChevronDown,
-  Wrench,
-  Sparkles,
-  Layers,
   AlertTriangle,
   CheckCircle2,
   Phone,

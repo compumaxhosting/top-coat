@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Send, AlertCircle, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { contactFormSchema } from "@/lib/contact-schema";
@@ -37,7 +37,7 @@ const ContactForm = ({
   const [submitError, setSubmitError] = useState("");
 
   // Generate a simple numeric code captcha (4 digits)
-  const generateCaptcha = () => {
+  const generateCaptcha = useCallback(() => {
     const code = String(Math.floor(1000 + Math.random() * 9000));
     setForm((prev) => ({ ...prev, captchaCode: code, captchaInput: "" }));
     setFieldErrors((prev) => {
@@ -45,12 +45,11 @@ const ContactForm = ({
       delete next.captchaInput;
       return next;
     });
-  };
+  }, []);
 
   useEffect(() => {
     generateCaptcha();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [generateCaptcha]);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
@@ -124,8 +123,7 @@ const ContactForm = ({
       setTimeout(() => {
         setSubmitStatus("idle");
       }, 5000);
-    } catch (error) {
-      console.error("Failed to submit form:", error);
+    } catch {
       setSubmitError("Unable to send message right now. Please try again later.");
       setSubmitStatus("error");
     } finally {

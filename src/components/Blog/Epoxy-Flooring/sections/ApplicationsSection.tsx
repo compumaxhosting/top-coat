@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Label, SectionHeading } from "../SectionPrimitives";
 
 export default function ApplicationsSection() {

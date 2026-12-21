@@ -20,11 +20,10 @@ const ProjectGallery = () => {
 					Project <span className="text-gradient-copper">Gallery</span>
 				</h2>
 				<div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-					{galleryImages.map((image, index) => (
+					{galleryImages.map((image) => (
 						<div
 							key={image.alt}
 							className={`overflow-hidden rounded-lg transition-all duration-700 ${isVisible ? "scale-100 opacity-100" : "scale-95 opacity-0"}`}
-							style={{ transitionDelay: `${index * 100}ms` }}
 						>
 							<Image
 								src={image.src}
