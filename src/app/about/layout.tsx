@@ -4,10 +4,10 @@ import Script from "next/script";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "About TopCoat Artistry LLC | Epoxy Flooring Experts in Wayne, NJ",
+  title: "About TopCoat | Wayne NJ Flooring Experts",
 
   description:
-    "TopCoat Artistry LLC is a trusted epoxy flooring contractor in Wayne, NJ serving Newark, Paterson & Jersey City. 20+ years of experience in garage, commercial & industrial floor coatings.",
+    "Trusted epoxy flooring contractor in Wayne, NJ serving Newark, Paterson, and Jersey City with 20+ years of experience.",
 
   keywords: [
     "TopCoat Artistry LLC",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.topcoat-llc.com/about",
-    title: "TopCoat Artistry LLC | Epoxy Flooring Specialists in North Jersey",
+    title: "TopCoat | Epoxy Flooring Specialists in North Jersey",
     description:
-      "Learn about TopCoat Artistry LLC, delivering high-performance epoxy flooring solutions across Wayne, Newark, Paterson & Jersey City. Built on 20+ years of expertise.",
+      "TopCoat delivers epoxy flooring solutions across Wayne, Newark, Paterson, and Jersey City with 20+ years of expertise.",
     siteName: "TopCoat Artistry LLC",
     images: [
       {

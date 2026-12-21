@@ -3,6 +3,8 @@ import Script from "next/script";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import BottomMenu from "@/components/Layout/BottomMenu";
+import WebVitalsReporter from "@/components/Analytics/WebVitalsReporter";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "TopCoat Artistry LLC offers expert epoxy flooring and decorative concrete in New Jersey. Custom garage floors, commercial coatings and terrazzo.",
+    "Expert epoxy flooring and decorative concrete in New Jersey, including garage floors, commercial coatings, and terrazzo.",
 
   keywords: [
     "Epoxy Flooring NJ",
@@ -51,7 +53,7 @@ export const metadata: Metadata = {
     siteName: "TopCoat Artistry LLC",
     title: "Epoxy Flooring NJ | TopCoat Artistry LLC",
     description:
-      "Discover professional epoxy flooring, decorative concrete, garage floor coatings, commercial flooring, and terrazzo solutions from TopCoat Artistry LLC in New Jersey.",
+      "Professional epoxy flooring, decorative concrete, garage coatings, and terrazzo solutions in New Jersey.",
     images: [
       {
         url: "/Images/hero-epoxy.webp",
@@ -67,7 +69,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Epoxy Flooring NJ | TopCoat Artistry LLC",
     description:
-      "Discover professional epoxy flooring, decorative concrete, garage floor coatings, commercial flooring, and terrazzo solutions from TopCoat Artistry LLC in New Jersey.",
+      "Professional epoxy flooring, decorative concrete, garage coatings, and terrazzo solutions in New Jersey.",
     images: ["/Images/hero-epoxy.webp"],
   },
 
@@ -222,6 +224,8 @@ export default function RootLayout({
 
         {children}
         <BottomMenu />
+        <WebVitalsReporter />
+        <SpeedInsights />
       </body>
     </html>
   );

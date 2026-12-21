@@ -3,10 +3,10 @@ import type { Metadata, Viewport } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Terrazzo Flooring Wayne NJ | Restoration & Installation | TopCoat Artistry",
+  title: "Terrazzo Flooring Wayne NJ | TopCoat",
 
   description:
-    "TopCoat Artistry LLC: Expert terrazzo flooring in Wayne, Newark, Paterson, & Jersey City. We specialize in terrazzo floor installation, professional polishing, and restoration services. Free NJ estimates!",
+    "Expert terrazzo flooring installation, polishing, and restoration in Wayne, Newark, and Jersey City.",
 
   keywords: [
     "terrazzo flooring contractors near me",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    title: "Expert Terrazzo Floor Installation & Polishing in North Jersey",
+    title: "Terrazzo Installation & Polishing NJ",
     description:
       "Premium terrazzo restoration and installation for homes and businesses in Wayne, Newark, and Jersey City. Discover the durability of TopCoat Artistry LLC.",
     url: "https://www.topcoat-llc.com/services/terrazzo-flooring-contractors-wayne-nj",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Terrazzo Flooring Contractors Wayne & Newark NJ",
+    title: "Terrazzo Contractors Wayne & Newark",
     description:
       "Restore your floors to a mirror finish. TopCoat Artistry LLC offers professional terrazzo polishing and installation across North Jersey.",
     images: ["https://www.topcoat-llc.com/Images/terrazzo.webp"],

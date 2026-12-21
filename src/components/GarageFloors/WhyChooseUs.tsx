@@ -23,9 +23,9 @@ const WhyChooseUs = () => {
 			<div className="container mx-auto px-4">
 					<div className="grid grid-cols-1 gap-6 md:gap-16 lg:grid-cols-2">
 					<div className={`transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"}`}>
-						<h1 className="mb-6 font-serif text-3xl font-bold text-white/90">
+						<h2 className="mb-6 font-serif text-3xl font-bold text-white/90">
 							Top-Rated Garage Floor Coating in <span className="text-gradient-copper">Wayne & North Jersey</span>
-						</h1>
+						</h2>
 						<p className="mb-4 font-sans leading-relaxed text-white/70">
 							TopCoat Artistry LLC is your local authority for high-performance garage floor coating near me. We specialize in transforming worn concrete into &quot;industrial-grade&quot; surfaces that withstand the harsh New Jersey climate. Serving Wayne, Newark, Paterson, and Jersey City, our garage flooring contractors New Jersey deliver durability that outlasts standard DIY kits.
 						</p>

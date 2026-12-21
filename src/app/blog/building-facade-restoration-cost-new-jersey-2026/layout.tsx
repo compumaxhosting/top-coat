@@ -7,7 +7,7 @@ const image =
   "https://www.topcoat-llc.com/Images/building-facade-restoration-new-jersey.webp";
 const title = "Building Facade Restoration Cost in New Jersey 2026";
 const description =
-  "Discover building facade restoration costs in New Jersey for 2026, including masonry repairs, waterproofing, access, and key pricing factors.";
+  "Facade restoration costs in New Jersey for 2026: masonry, waterproofing, access, and key pricing factors.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

@@ -24,10 +24,10 @@ const WhyChooseUs = () => {
 					<div className="grid grid-cols-1 gap-6 md:gap-16 lg:grid-cols-2">
 					{/* Left Column - Main Content */}
 					<div className={`transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"}`}>
-						<h1 className="mb-6 font-serif text-3xl font-bold text-white/90">
+						<h2 className="mb-6 font-serif text-3xl font-bold text-white/90">
 							Professional Terrazzo Flooring Services in <br />
 							<span className="text-gradient-copper">Wayne & North Jersey</span>
-						</h1>
+						</h2>
 
 						<p className="mb-4 font-sans leading-relaxed text-white/70">
 							<strong>TopCoat Artistry LLC</strong> is the premier choice for elegant, high-performance terrazzo flooring in Wayne, NJ. We specialize in both modern terrazzo floor installation services and precision terrazzo floor restoration services for residential and commercial properties. Serving Newark, Paterson, Jersey City, and the greater Passaic County area, we bring artistry and durability to every square foot.

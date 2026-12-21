@@ -23,9 +23,9 @@ const WhyChooseUs = () => {
 			<div className="container mx-auto px-4">
 					<div className="grid grid-cols-1 gap-6 md:gap-16 lg:grid-cols-2">
 					<div className={`transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"}`}>
-						<h1 className="mb-6 font-serif text-3xl font-bold text-white/90">
+						<h2 className="mb-6 font-serif text-3xl font-bold text-white/90">
 							Top-Rated Stamped Concrete Services in <span className="text-gradient-copper">Wayne & North Jersey</span>
-						</h1>
+						</h2>
 						<p className="mb-4 font-sans leading-relaxed text-white/70">
 							TopCoat Artistry LLC is the leading name for premium stamped concrete in Wayne, NJ. We provide decorative and durable outdoor solutions tailored for the North Jersey climate. From elegant stamped concrete patio contractors NJ to high-traffic stamped concrete driveway NJ installations, our team serves Newark, Paterson, Jersey City, and all of Passaic County.
 						</p>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
-  title: "Building Facade Contractors Wayne NJ | Facade Restoration & Repair | Topcoat LLC",
+  title: "Facade Contractors Wayne NJ | TopCoat",
   description: "Expert Building Facade Contractors Wayne NJ providing facade restoration, waterproofing, masonry repair & building envelope services.",
   keywords: [
     "Building Facade Contractors Wayne NJ",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Building Facade Contractors Wayne NJ | Facade Restoration & Repair",
+    title: "Facade Contractors Wayne NJ | Restoration",
     description: "Professional facade restoration, commercial facade repair, waterproofing, masonry restoration and building envelope services in Wayne NJ.",
     url: "https://www.topcoat-llc.com/services/building-facade-contractors-wayne-nj",
     siteName: "Topcoat LLC",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Building Facade Contractors Wayne NJ | Topcoat LLC",
+    title: "Facade Contractors Wayne NJ | TopCoat",
     description: "Trusted facade restoration, masonry repair and building envelope contractors serving Wayne NJ and North Jersey.",
     images: ["https://www.topcoat-llc.com/Images/building-facade.webp"],
   },

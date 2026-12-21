@@ -26,12 +26,12 @@ const WhyChooseUs = () => {
 						className={`transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"
 							}`}
 					>
-						<h1 className="mb-6 font-serif text-3xl font-bold text-white/90">
+						<h2 className="mb-6 font-serif text-3xl font-bold text-white/90">
 							TopCoat Artistry LLC: {" "}
 							<span className="text-gradient-copper">
 								Premier Epoxy Flooring in Wayne & North Jersey
 							</span>
-						</h1>
+						</h2>
 
 						<p className="mb-4 font-sans leading-relaxed text-white/70">
 							Upgrade your property with TopCoat Artistry LLC, the leading authority for epoxy flooring in Wayne, NJ. We provide high-performance epoxy floor coating solutions specifically engineered to withstand the unique New Jersey climate. From heavy-duty industrial epoxy flooring in Newark to elegant residential epoxy flooring in Jersey City, our surfaces offer unmatched durability and bespoke style.

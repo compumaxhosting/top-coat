@@ -25,9 +25,9 @@ const WhyChooseUs = () => {
           <div
             className={`transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"}`}
           >
-            <h1 className="mb-6 font-serif text-3xl font-bold text-white/90">
+            <h2 className="mb-6 font-serif text-3xl font-bold text-white/90">
               Premier Custom Decorative Concrete in <span className="text-gradient-copper">New Jersey</span>
-            </h1>
+            </h2>
             <p className="mb-4 font-sans leading-relaxed text-white/70">
               TopCoat Artistry LLC sets the gold standard for high-end custom decorative concrete in NJ. As the leading decorative concrete contractors near me, we specialize in transforming standard concrete into architectural centerpieces. Serving Wayne, Newark, Paterson, and Jersey City, our &quot;artisan-grade&quot; finishes offer a seamless blend of aesthetic luxury and &quot;industrial-grade&quot; durability.
             </p>

@@ -7,7 +7,7 @@ const image =
   "https://www.topcoat-llc.com/Images/garage-floor-coating-2026.webp";
 const title = "How to Choose Garage Floor Coating Contractors in 2026";
 const description =
-  "Learn how to choose the best garage floor coating contractors in Wayne, NJ, and nearby areas. Compare coatings, costs, warranties, and installation quality.";
+  "How to choose garage floor coating contractors in Wayne, NJ: compare coatings, costs, warranties, and quality.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

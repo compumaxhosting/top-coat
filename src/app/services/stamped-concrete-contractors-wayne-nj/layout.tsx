@@ -3,10 +3,10 @@ import type { Metadata, Viewport } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Stamped Concrete Wayne NJ | Decorative Patios & Driveways | TopCoat Artistry",
+  title: "Stamped Concrete Wayne NJ | TopCoat Artistry",
 
   description:
-    "TopCoat Artistry LLC: Professional stamped concrete in Wayne, Newark, & Jersey City. We specialize in decorative stamped concrete patios, driveways, and installation services. Salt-resistant NJ finishes. Free quotes!",
+    "Professional stamped concrete patios and driveways in Wayne, Newark, and Jersey City.",
 
   keywords: [
     "stamped concrete near me",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Expert Stamped Concrete Patios & Driveways in North Jersey",
     description:
-      "Elevate your curb appeal with professional stamped concrete services. Serving Wayne, Newark, Paterson, and Jersey City. High-end textures by TopCoat Artistry LLC.",
+      "Professional stamped concrete services for Wayne, Newark, Paterson, and Jersey City.",
     url: "https://www.topcoat-llc.com/services/stamped-concrete-contractors-wayne-nj",
     siteName: "TopCoat Artistry LLC",
     images: [

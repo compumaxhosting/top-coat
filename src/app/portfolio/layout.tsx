@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Our Portfolio | Epoxy Flooring & Concrete Gallery NJ",
+  title: "NJ Epoxy & Concrete Portfolio | TopCoat Artistry",
 
   description:
-    "View our portfolio of high-end epoxy flooring, stamped concrete, and terrazzo projects across Wayne, Newark, and Jersey City, NJ. 20+ years of quality craftsmanship.",
+    "Browse epoxy flooring, stamped concrete, and terrazzo projects across Wayne, Newark, and Jersey City, NJ.",
 
   keywords: [
     "Epoxy Flooring Portfolio NJ",

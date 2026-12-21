@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Epoxy Flooring & Concrete Services NJ",
 
   description:
-    "Explore professional epoxy flooring, stamped concrete, and terrazzo services by TopCoat Artistry LLC. Premium surface solutions in Wayne, Newark, and Jersey City, NJ.",
+    "Professional epoxy flooring, stamped concrete, and terrazzo services in Wayne, Newark, and Jersey City.",
 
   keywords: [
     "Epoxy Flooring Services NJ",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: "https://www.topcoat-llc.com/services",
     title: "Top-Rated Epoxy & Decorative Concrete Services in New Jersey",
     description:
-      "From high-end garage epoxy to custom stamped concrete, TopCoat Artistry LLC provides durable, artistic flooring solutions for NJ homes and businesses.",
+      "Durable epoxy, stamped concrete, and terrazzo solutions for homes and businesses across New Jersey.",
     siteName: "TopCoat Artistry LLC",
     images: [
       {
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "NJ's Best Epoxy & Stamped Concrete Services",
     description:
-      "Transform your space with TopCoat Artistry LLC. Serving Wayne, Newark, and Jersey City with 20+ years of flooring expertise.",
+      "Serving Wayne, Newark, and Jersey City with 20+ years of flooring expertise.",
     images: ["https://www.topcoat-llc.com/Images/Hero-section.webp"],
   },
 };

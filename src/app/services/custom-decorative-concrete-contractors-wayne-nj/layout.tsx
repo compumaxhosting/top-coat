@@ -3,10 +3,10 @@ import type { Metadata, Viewport } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Custom Decorative Concrete NJ | Bespoke Surface Artistry | TopCoat Artistry",
+  title: "Custom Decorative Concrete NJ | TopCoat",
 
   description:
-    "TopCoat Artistry LLC: Premier decorative concrete contractors in NJ. Expert custom installation, colored concrete, and stamped designs in Wayne, Newark, & Jersey City. Artisan-grade outdoor surfaces.",
+    "Custom decorative concrete, colored finishes, and stamped designs in Wayne, Newark, and Jersey City.",
 
   keywords: [
     "decorative concrete contractors near me",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    title: "Bespoke Surface Artistry: Premier Custom Decorative Concrete NJ",
+    title: "Custom Decorative Concrete NJ | TopCoat",
     description:
-      "Elevate your outdoor space with artisan-grade decorative concrete. Serving Wayne, Newark, and Jersey City with custom colors and textures. Professional NJ installation.",
+      "Upgrade outdoor spaces with custom decorative concrete in Wayne, Newark, and Jersey City.",
     url: "https://www.topcoat-llc.com/services/custom-decorative-concrete-contractors-wayne-nj",
     siteName: "TopCoat Artistry LLC",
     images: [

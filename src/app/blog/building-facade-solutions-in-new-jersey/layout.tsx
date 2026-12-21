@@ -2,7 +2,7 @@ import React from "react";
 import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
-  title: "Building Facade Solutions in New Jersey | Durable & Modern Exteriors",
+  title: "Building Facade Solutions NJ | TopCoat",
   description:
     "Professional building facade solutions in New Jersey. Improve durability, energy efficiency, design, and curb appeal with expert exterior services.",
   keywords: [

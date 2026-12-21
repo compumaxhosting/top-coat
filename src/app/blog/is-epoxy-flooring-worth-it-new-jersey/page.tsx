@@ -7,7 +7,7 @@ import BlogPostHero from "@/components/Blog/Is-Epoxy-Flooring-NJ/BlogPostHero";
 import BlogPostContent from "@/components/Blog/Is-Epoxy-Flooring-NJ/BlogPostContent";
 
 export const metadata: Metadata = {
-  title: "Epoxy Flooring NJ: Benefits, Costs & Best Applications | TopCoat Artistry LLC",
+  title: "Epoxy Flooring NJ: Costs & Benefits | TopCoat",
   description:
     "Discover epoxy flooring NJ benefits, installation costs, durability, and the best garage, residential, and commercial flooring solutions in New Jersey.",
   keywords: [
@@ -33,8 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "article",
-    title:
-      "Is Epoxy Flooring Worth It in New Jersey? Benefits, Costs & Applications",
+    title: "Epoxy Flooring Worth It in NJ?",
     description:
       "Explore epoxy flooring NJ benefits, costs, durability, and the best applications for residential garages, basements, and commercial properties.",
     url:
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Epoxy Flooring NJ: Benefits, Costs & Best Applications",
+    title: "Epoxy Flooring NJ: Costs & Benefits",
     description:
       "Is epoxy flooring worth it in New Jersey? Explore costs, benefits, installation, and residential and commercial applications.",
     images: ["https://www.topcoat-llc.com/Images/epoxy-flooring2.webp"],

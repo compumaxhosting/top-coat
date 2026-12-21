@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://www.topcoat-llc.com"),
-	title: "Contact Us | Free Estimate for Epoxy & Concrete NJ | TopCoat Artistry LLC",
+	title: "Contact TopCoat | Free Epoxy Flooring Estimate",
 	description:
-		"Contact TopCoat Artistry LLC for a free estimate on epoxy flooring, terrazzo, stamped concrete, and garage coatings in Wayne, Newark, Paterson & Jersey City, NJ. Call (201) 315-2633.",
+		"Request a free epoxy flooring, terrazzo, stamped concrete, or garage coating estimate in Wayne and North Jersey.",
 	alternates: {
 		canonical: "/contact",
 	},

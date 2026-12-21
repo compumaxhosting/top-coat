@@ -3,10 +3,10 @@ import type { Metadata, Viewport } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Garage Floor Coating Contractors in Wayne, NJ | Epoxy & Polyaspartic Flooring | TopCoat Artistry LLC",
+  title: "Garage Floor Coating Wayne NJ | TopCoat",
 
   description:
-    "TopCoat Artistry LLC provides professional garage floor coating services in Wayne, NJ. We specialize in epoxy flooring, polyaspartic coatings, decorative concrete, concrete resurfacing, and commercial flooring for homes and businesses throughout Bergen County and Northern New Jersey.",
+    "Professional epoxy and polyaspartic garage floor coatings in Wayne and Northern New Jersey.",
 
   keywords: [
     "garage floor coating contractors Wayne NJ",
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    title: "Garage Floor Coating Contractors in Wayne, NJ | TopCoat Artistry LLC",
+    title: "Garage Floor Coating Wayne NJ | TopCoat",
     description:
-      "Transform your garage with premium epoxy and polyaspartic floor coatings in Wayne, NJ. Durable, slip-resistant, and professionally installed concrete coating solutions for residential and commercial properties.",
+      "Premium epoxy and polyaspartic garage coatings in Wayne, NJ for durable residential and commercial floors.",
     url: "https://www.topcoat-llc.com/services/garage-floor-coating-contractors-in-wayne-nj",
     siteName: "TopCoat Artistry LLC",
     images: [
@@ -69,9 +69,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Garage Floor Coating Contractors in Wayne, NJ | TopCoat Artistry LLC",
+    title: "Garage Floor Coating Wayne NJ | TopCoat",
     description:
-      "Professional epoxy and polyaspartic garage floor coatings in Wayne, NJ. Durable flooring systems for homes, garages, warehouses, and commercial facilities.",
+      "Professional epoxy and polyaspartic garage coatings in Wayne, NJ for homes and commercial facilities.",
     images: ["https://www.topcoat-llc.com/Images/garage-floor.webp"],
     site: "@TopCoatLLC",
   },

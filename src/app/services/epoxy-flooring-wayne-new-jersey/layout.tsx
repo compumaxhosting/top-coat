@@ -4,10 +4,10 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
 
-  title: "Epoxy Flooring Wayne NJ | TopCoat Artistry LLC | Garage & Commercial",
+  title: "Epoxy Flooring Wayne NJ | TopCoat Artistry",
 
   description:
-    "TopCoat Artistry LLC offers professional epoxy flooring in Wayne, Newark, & Jersey City. High-performance garage epoxy, commercial coatings, and industrial floor installation. Get a free estimate today!",
+    "Professional epoxy flooring in Wayne, Newark, and Jersey City for garages, commercial spaces, and industrial floors.",
 
   keywords: [
     "epoxy flooring Wayne NJ",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.topcoat-llc.com/services/epoxy-flooring-wayne-new-jersey",
-    title: "TopCoat Artistry LLC: Durable Epoxy Flooring & Coatings in North Jersey",
+    title: "Epoxy Flooring & Coatings in North Jersey",
     description:
       "Transform your garage, home, or business with industrial-grade epoxy floor coatings. Serving Wayne, Newark, Paterson, and Jersey City.",
     siteName: "TopCoat Artistry LLC",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Epoxy Flooring Wayne NJ | Garage & Commercial Coatings | TopCoat",
+    title: "Epoxy Flooring Wayne NJ | TopCoat",
     description:
       "High-performance epoxy flooring for garages, homes, and businesses in Wayne, Newark & Jersey City.",
     images: ["https://www.topcoat-llc.com/Images/Service-Epoxy-Flooring.webp"],

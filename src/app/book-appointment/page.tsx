@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.topcoat-llc.com"),
-  title: "Book an Appointment | Free Estimate | TopCoat Artistry LLC",
+  title: "Book an Appointment | TopCoat Artistry",
   description:
     "Schedule an appointment or request a free estimate for epoxy flooring, terrazzo, garage coatings, and stamped concrete in Wayne & Northern NJ.",
   alternates: {
