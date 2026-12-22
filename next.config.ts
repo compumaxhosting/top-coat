@@ -33,6 +33,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/contact.php",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
         source: "/services/epoxy-flooring",
         destination: "/services/epoxy-flooring-wayne-new-jersey",
         permanent: true,
